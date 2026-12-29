@@ -1,0 +1,373 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.image{
+    text-align: center;
+}
+body {
+    font-family: Arial, sans-serif;
+    color: #172b45;
+    background-color: white;
+    font-size: 13px;
+}
+header{
+    background:darkgreen;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 4px solid orange;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo h3{
+    color: white;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.logo p{
+    color: #c69b36;
+    font-size: 12px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+.links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    list-style: none;
+}
+
+.links a {
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.links a:hover {
+    color: #c69b36;
+}
+
+.links .btn {
+    background-color: #c69b36;
+    color: white;
+    padding: 10px;
+    border-radius: 4px;
+}
+.hero{
+    background: linear-gradient(110deg,darkgreen,rgb(87, 167, 87));
+    margin-bottom: 10px;
+    color:white;
+    padding: 30px 8%;
+   letter-spacing: 1px;
+   font-size: 12px;
+}
+.tag h4{
+    color: #c69b36;
+   font-size: 14px;
+}
+.tag h3{
+    font-size: 16px;
+}
+.tag p{
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+.hero .btn{
+    background: orange;
+    border-radius: 4px;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+   line-height: 1.6;
+}
+#about{
+    background: white;
+    padding: 20px 8%;
+}
+.market h4{
+    color: #c69b36;
+    font-size: 14px;
+
+}
+.market p{
+    letter-spacing: 1px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+#products{
+    border: 1px solid lightgray;
+    background-color: #f3f8f5;
+    border-radius: 4px;
+    padding: 15px 8%;
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:10px;
+   box-shadow: 0px 4px 4px lightcyan;
+}
+.card{
+    border-radius: 4px;
+    border: 1px solid lightgray;
+    padding: 12px;
+    background: white;
+    border-top: 3px solid gray;
+}
+.card h4{
+   
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.card p{
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+.card .btn{
+    text-decoration: none;
+    color: orange;
+    padding: 10px;
+    cursor: pointer;
+}
+.why{
+    padding: 20px 8%;
+ 
+}
+.choose-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:10px;
+    padding: 20px;
+   box-shadow: 0px 4px 4px lightcyan;
+}
+.cards{
+    padding: 10px;
+   box-shadow: 0px 4px 4px lightcyan;
+   border: 1px solid lightblue;
+}
+.cards h4{
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.cards p{
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+.subscriptions{
+     margin: 16px;
+    background-color: #fff3c4;
+    border: 1px solid #d8bd68;
+    border-left: 5px solid #ad7a1d;
+    padding: 12px;
+    color: #674c24;
+}
+
+.subscriptions h3 {
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+
+.subscriptions button {
+    background-color: #174a35;
+    margin-top: 5px;
+   padding:10px;
+    color: white;
+}
+.announcements {
+    padding: 40px;
+}
+
+.announcements ul {
+    padding-left: 17px;
+    color: #444;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #103b2b;
+    color: #dce7df;
+    padding: 12px ;
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+}
+/* RESPONSIVE DESIGN */
+   @media(max-width:600px){
+    header{
+        flex-direction: column;
+        gap: 12px;
+    }
+    nav .links{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+    .container{
+        grid-template-columns: 1fr;
+    }
+   .choose-container{
+    grid-template-columns: repeat(2,1fr);
+   }
+   footer{
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+   }
+    
+   }
+
+
+
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <div>
+           <h3>GREEN LEAF</h3>
+           <p> ORGANIC MARKET</p>
+            </div>    
+        </div>
+         <nav>
+            <ul class="links">
+                <li> <a href="#"> HOME</a></li>
+                <li> <a href="#about"> ABOUT</a></li>
+                <li> <a href="#products"> PRODUCTS</a></li>
+                <li> <a href="#subscrip"> SUBSCRIPTIONS</a></li>
+                <li> <a href="#contact"> CONTACT</a></li>
+                <li><a href="#shop" class="btn"> SHOP NOW</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="tag"> 
+                <h4> FRESH HARVEST &bull; FARM TO TABLE</h4>
+                <h3> BRING FRESH ORGANIC GOODNESS TO YOUR HOME</h3>
+                <P> Discover pesticide-free vegetables,cold-pressed oils,and artisan pantry essentials delivered straight from local farms.</P>
+                <a href="#" class="btn"> ORDER FRESH BOX</a>
+            </div>
+
+        </section>
+        <!-- ABOUT SECTION -->
+        <section id="about">
+            <div class="market">
+                <h4> PURE FOOD,HEALTHY LIVING</h4>
+                <h3> ABOUT OUR MARKET</h3>
+                <p> GreenLeaf Organic Market connects health-concious families with certified local growers.Every harvest is picked fresh,packed without plastic,and delivered within 24hours to preserve the natural nutrients,flavours and sustainability.</p>
+
+            </div>
+
+        </section>
+        <div class="image">
+    <img src="./images.jpg" alt="pic" width="600px" height="300px">
+    </div>
+        <!-- CATEGORIES SECTION -->
+
+        <section id="products">
+            
+                 <h3> EXPLORE OUR CATEGORIES</h3>
+                <P> Choose wholesome staples tailored for your daily kitchen needs.</P>
+        
+           
+                <div class="container">
+                <article class="card">
+                    <h4> FRESH PRODUCE</h4>
+                    <p> Seasonal leafy greens,heirloom tomatoes,root vegetables,and orchard fruits picked daily.</p>
+                    <a href="#" class="btn"> SHOP NOW &rarr;</a>
+                </article>
+                <article class="card">
+                    <h4> ORGANIC PANTRY</h4>
+                    <p> Cold pressed wood-ghani olis,unploished millets,wildflower honey,and heirloom grains.</p>
+                    <a href="#" class="btn"> SHOP NOW &rarr;</a>
+                </article>
+                <article class="card">
+                    <h4> ARTISAN DAIRY</h4>
+                    <p> Farm-Fresh A2 milk,cultured butter,handmade panner and probiotic village curd.</p>
+                    <a href="#" class="btn"> SHOP NOW &rarr;</a>
+                </article>
+
+
+            </div>
+
+        </section>
+        <!-- WHY CHOOSE SECTION -->
+        <section class="why">
+            
+                <h3> WHY CHOOSE US?</h3>
+                <P> Creating a cleaner and healthier food experience for every household.</P>
+            <div class="choose-container">
+                <article class="cards">
+                    <h4> 100% CERTIFIED</h4>
+                    <P> Lab-tested Organic produce free from synthetic sprays</P>
+                </article>
+                <article class="cards">
+                    <h4>LOCAL FARMERS</h4>
+                    <P> Direct fair-trade sourcing within a 60km radius.</P>
+                </article>
+                <article class="cards">
+                    <h4> 24-HR DELIVERY</h4>
+                    <P> Harvest at dawn and delivered chilled to your door</P>
+                </article>
+                <article class="cards">
+                    <h4> ECO-PACKING</h4>
+                    <P>Reusable cloth totoes and biodegradable paper crates.</P>
+                </article>
+
+                
+            </div>
+        </section>
+        <!-- SUBSCRIPTIONS -->
+        <section class="subscriptions">
+          
+                <h3> WEEKLY HARVEST BOX 2027 NOW OPEN</h3>
+                <P> Take the first step toward effortless heathy eating.Subscriptions are open for weekly and bi-weekly farm boxes.</P>
+                <p> <strong>Included: </strong>12 seasonal vegetables,3 fruit varieties, and a rotating pantry sample.</p>
+                <p> <strong> Delivery Slots:Every Tuesday,Thursday,and Saturday morning before 8:00 AM</strong></p>
+               <button> SUBSCRIBE NOW</button>
+
+        </section>
+        <!-- ANNOUNCEMENTS SECTION -->
+        <section class="announcements">
+        <h2>LATEST ANNOUNCEMENTS</h2>
+
+        <ul>
+            <li>Weekly Harvest Box subscriptions open for the new season.</li>
+            <li>Weekend Farmers' Pop-Up Market registration is now live.</li>
+            <li>Healthy Meal Prep & Nutrition Workshop scheduled for January.</li>
+            <li>Fresh cold-pressed sesame and groundnut oil batch arriving soon.</li>
+        </ul>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy;2026 GreenLeaf Organic Market. All Rights Reserved.</p>
+        <p>Practical - Set C &bull; Page 1 of 2</p>
+    </footer>
+
+    </main>
+</body>
+</html>
+    
+ 
